@@ -1,0 +1,92 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Word to HTML Converter - Professional Online Tool</title>
+    <meta name="description" content="Convert your visual text documents to HTML code instantly. Professional HTML cleaning and formatting tool with real-time preview.">
+    <meta name="keywords" content="text,html,converter,wysiwyg,html cleaner,code formatter">
+    <meta property="og:title" content="Word to HTML Converter">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Convert your visual text documents to HTML code instantly. Edit and clean your markup with a couple of clicks.">
+    <script src="tiny/tinymce.min.js"></script>
+    <script src="tiny/plugins/table/plugin.min.js"></script>
+    <script src="tiny/plugins/paste/plugin.min.js"></script>
+    <script src="jquery/jquery-1.10.2.min.js"></script>
+    <script src="jquery/jquery-ui.min.js"></script>
+    <script src="syntax/lib/codemirror.js"></script>
+    <script src="syntax/addon/fold/xml-fold.js"></script>
+    <script src="syntax/addon/edit/matchtags.js"></script>
+    <script src="syntax/addon/selection/active-line.js"></script>
+    <script src="syntax/mode/xml/xml.js"></script>
+    <link href="jquery/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
+    <link rel="stylesheet" href="syntax/doc/docs.css">
+    <link rel="stylesheet" href="syntax/lib/codemirror.css">
+    <script src="wordtohtml.js"></script>
+    <link rel="stylesheet" type="text/css" href="wordtohtml.css?y=2">
+</head>
+
+<body>
+   
+
+    <div id="wrapTop">
+        <div id="textEditorWrapper">
+            <form method="post">
+                <textarea id="textEditor" name="textEditor"></textarea>
+            </form>
+        </div>
+        <div id="htmlWrapper">
+            <div id="htmlInsideWrapper">
+                <div id="codemirrorEditor"></div>
+            </div>
+        </div>
+    </div>
+     <footer class="footer">
+        <div class="htmlCleanList">
+            <div>
+                <input type="checkbox" id="Clean001" data-option="1">
+                <label class="htmlCo" for="Clean001">Inline styles</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean002" data-option="2">
+                <label class="htmlCo" for="Clean002">Classes &amp; IDs</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean003" data-option="3">
+                <label class="htmlCo" for="Clean003">Empty tags</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean004" data-option="4">
+                <label class="htmlCo" for="Clean004">Tags with 1 space</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean005" data-option="5">
+                <label class="htmlCo" for="Clean005">Successive spaces</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean006" data-option="6">
+                <label class="htmlCo" for="Clean006">Comments</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean007" data-option="7">
+                <label class="htmlCo" for="Clean007">Tag attributes</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Clean008" data-option="8">
+                <label class="htmlCo" for="Clean008">All tags</label>
+            </div>
+        </div>
+        <div class="button-group">
+            <button class="mainButtonStyle doSourceClean" title="Make all checked cleaning options">Clean</button>
+            <button class="mainButtonStyle" id="undo" title="Undo">Undo</button>
+            <button class="mainButtonStyle" id="clearPage" title="Clear page">Clear</button>
+            <button class="mainButtonStyle loadDemoText" title="Load demo content">Demo</button>
+            <button class="mainButtonStyle loremIpsum" title="Load Lorem Ipsum">Lorem Ipsum</button>
+            <button class="mainButtonStyle" id="intentationSet" title="Visualize tag hierarchy">Indent</button>
+            <button class="mainButtonStyle sourceMinimizer" title="Compress HTML">Compress</button>
+        </div>
+    </footer>
+</body>
+
+</html>
